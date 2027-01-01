@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="my">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070b16">
+<title>Aung Chan Min | Birthday Surprise</title>
+<style>
+:root{--bg:#070b16;--panel:#101a2d;--cyan:#48eaff;--violet:#a77bff;--text:#effaff;--muted:#a5b7ce}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 15% 5%,#172c52,transparent 32%),radial-gradient(circle at 90% 35%,#281545,transparent 30%),var(--bg);color:var(--text);font-family:system-ui,"Noto Sans Myanmar",sans-serif;min-height:100vh}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.2;background-image:linear-gradient(#48eaff18 1px,transparent 1px),linear-gradient(90deg,#48eaff18 1px,transparent 1px);background-size:38px 38px}
+.wrap{width:min(980px,92%);margin:auto;position:relative}nav{display:flex;justify-content:space-between;padding:22px 0;color:var(--muted);font:12px monospace;letter-spacing:2px}.logo{color:var(--cyan);text-shadow:0 0 14px #48eaff}
+.hero{min-height:70vh;display:grid;place-items:center;text-align:center;padding:50px 0}.kicker{color:var(--cyan);font:12px monospace;letter-spacing:4px}h1{font-size:clamp(36px,9vw,80px);line-height:1.1;margin:20px 0;text-shadow:0 0 12px #48eaff99,0 0 35px #617cff77}.sub,.desc{color:var(--muted);line-height:1.9}.sub{font-size:17px}
+.panel{margin:22px 0;padding:clamp(20px,4vw,32px);border:1px solid #48eaff44;border-radius:18px;background:linear-gradient(145deg,#101b30ee,#0a1020f2);box-shadow:0 15px 50px #0008}.title{font-size:clamp(23px,5vw,34px);margin:10px 0}.btn{border:1px solid var(--cyan);border-radius:10px;padding:14px 22px;background:linear-gradient(100deg,#10394b,#291944);color:white;font-weight:bold;cursor:pointer;box-shadow:0 0 20px #48eaff33}.btn.alt{border-color:var(--violet);background:#24183a}
+.count{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;max-width:620px;margin:25px auto}.time{background:#080f20;border:1px solid #637dff66;border-radius:12px;padding:15px 3px}.time b{display:block;color:var(--cyan);font:clamp(23px,6vw,38px) monospace}.time span{font-size:12px;color:var(--muted)}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:20px}.photo{aspect-ratio:4/5;border:1px solid #48eaff66;border-radius:12px;overflow:hidden;background:linear-gradient(135deg,#142541,#25163b);display:grid;place-items:center;text-align:center;color:#b7cce0}.photo img{width:100%;height:100%;object-fit:cover}.photo em{font-style:normal;font-size:13px;padding:10px}
+#surprise{display:none;text-align:center}#surprise.show{display:block;animation:pop .6s ease}.big{font-size:70px}.message{font-size:19px;line-height:2}footer{text-align:center;color:#7089a6;font:11px monospace;letter-spacing:2px;padding:35px 0}
+#fx{position:fixed;inset:0;pointer-events:none;z-index:5}
+@keyframes pop{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media(max-width:650px){.gallery{grid-template-columns:repeat(2,1fr)}.gallery .photo:last-child{display:none}.count{gap:5px}.time{padding:12px 2px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+</style></head>
+<body><canvas id="fx"></canvas><main class="wrap">
+<nav><div class="logo">◈ ACM // BIRTHDAY.EXE</div><div>● SYSTEM ONLINE</div></nav>
+<header class="hero"><div><div class="kicker">[ INCOMING SPECIAL EVENT ]</div><h1>AUNG CHAN MIN</h1><p class="sub">ဒီနေ့က မင်းအတွက် သီးသန့်ဖန်တီးထားတဲ့နေ့လေး။<br>အဆုံးထိကြည့်ဖို့ မမေ့နဲ့… Surprise တစ်ခုရှိတယ်။</p><button class="btn" onclick="document.querySelector('#timer').scrollIntoView({behavior:'smooth'})">စတင်ကြည့်မယ် ↓</button></div></header>
+<section class="panel" id="timer"><div class="kicker">01 // EVENT TIMER</div><h2 class="title">မွေးနေ့ Countdown</h2><p class="desc">ဇန်နဝါရီ ၁၅ ရက်နေ့အတွက် အချိန်ရေတွက်နေပါတယ်။</p><div class="count"><div class="time"><b id="d">00</b><span>ရက်</span></div><div class="time"><b id="h">00</b><span>နာရီ</span></div><div class="time"><b id="m">00</b><span>မိနစ်</span></div><div class="time"><b id="s">00</b><span>စက္ကန့်</span></div></div><p class="desc" id="note" style="text-align:center">မင်းရဲ့နေ့လေးကို စောင့်မျှော်နေတယ်။</p></section>
+<section class="panel"><div class="kicker">02 // MEMORY DATABASE</div><h2 class="title">အမှတ်တရ ပုံရိပ်များ</h2><p class="desc">GitHub Repository ထဲက <b>images</b> folder မှာ photo1.jpg, photo2.jpg, photo3.jpg ဆိုပြီး ပုံတွေတင်ပါ။</p><div class="gallery">
+<div class="photo"><img src="images/photo1.jpg" alt="အမှတ်တရပုံ ၁" onerror="this.outerHTML='<em>PHOTO 01<br>images/photo1.jpg</em>'"></div>
+<div class="photo"><img src="images/photo2.jpg" alt="အမှတ်တရပုံ ၂" onerror="this.outerHTML='<em>PHOTO 02<br>images/photo2.jpg</em>'"></div>
+<div class="photo"><img src="images/photo3.jpg" alt="အမှတ်တရပုံ ၃" onerror="this.outerHTML='<em>PHOTO 03<br>images/photo3.jpg</em>'"></div>
+</div></section>
+<section class="panel" style="text-align:center"><div class="kicker">03 // SECRET UNLOCK</div><h2 class="title">လျှို့ဝှက်လက်ဆောင်</h2><p class="desc">အောက်က ခလုတ်ကိုနှိပ်ပြီး မင်းအတွက် Message ကို ဖွင့်ကြည့်လိုက်။</p><button class="btn alt" id="unlock">🔓 Surprise ဖွင့်မယ်</button>
+<div id="surprise"><div class="big">🎂🚀🎉</div><h2 class="title">မွေးနေ့မှာ ပျော်ရွှင်ပါစေ Aung Chan Min!</h2><p class="message">အသက်တစ်နှစ်ကြီးသွားပြီနော်…<br>အရင်ကထက် ပိုပြီး အတွေးအခေါ်ကြီးလာမယ်လို့ မျှော်လင့်ပါတယ်။ 😎<br><b>ဒါပေမဲ့ ဉာဏ်ကတော့ Update မတက်သေးဘူးထင်တယ်။ 😂</b></p><p class="desc">စတာပါကွာ။ ကျန်းမာပျော်ရွှင်ပြီး လိုချင်တဲ့အရာတွေအားလုံး ပြည့်စုံပါစေ။ သူငယ်ချင်းကောင်းတစ်ယောက်အဖြစ် အမြဲရှိနေမယ်။ 🤝</p><div class="kicker">MISSION COMPLETE // HAPPY BIRTHDAY</div></div></section>
+<footer>MADE WITH ♥ FOR AUNG CHAN MIN // JANUARY 15</footer></main>
+<script>
+function nextDate(){let n=new Date(),y=n.getFullYear(),t=new Date(y,0,15);if(n>=t)t=new Date(y+1,0,15);return t}
+let target=nextDate();function tick(){let n=new Date();if(n>=target)target=nextDate();let x=Math.max(0,target-n),v={d:Math.floor(x/86400000),h:Math.floor(x/3600000)%24,m:Math.floor(x/60000)%60,s:Math.floor(x/1000)%60};for(let k in v)document.getElementById(k).textContent=String(v[k]).padStart(2,'0');document.getElementById('note').textContent=n.getMonth()===0&&n.getDate()===15?'ဒီနေ့က မင်းရဲ့နေ့ပဲ။ မွေးနေ့မှာ ပျော်ရွှင်ပါစေ! 🎉':'မင်းရဲ့နေ့လေးကို စောင့်မျှော်နေတယ်။'}
+tick();setInterval(tick,1000);
+const canvas=document.getElementById('fx'),c=canvas.getContext('2d');let bits=[],active=false;function size(){canvas.width=innerWidth;canvas.height=innerHeight}addEventListener('resize',size);size();
+function burst(){for(let i=0;i<130;i++)bits.push({x:innerWidth/2,y:innerHeight*.4,vx:(Math.random()-.5)*9,vy:-Math.random()*9-2,life:120,h:170+Math.random()*170,z:3+Math.random()*5});if(!active){active=true;draw()}}
+function draw(){c.clearRect(0,0,canvas.width,canvas.height);bits=bits.filter(p=>p.life-->0);for(let p of bits){p.x+=p.vx;p.y+=p.vy;p.vy+=.14;c.fillStyle=`hsl(${p.h} 95% 65%)`;c.fillRect(p.x,p.y,p.z,p.z*1.5)}if(bits.length)requestAnimationFrame(draw);else active=false}
+document.getElementById('unlock').onclick=()=>{document.getElementById('surprise').classList.add('show');document.getElementById('unlock').textContent='🎉 ဖွင့်ပြီးပြီ!';document.getElementById('unlock').disabled=true;burst();document.getElementById('surprise').scrollIntoView({behavior:'smooth',block:'center'})};
+</script></body></html>
